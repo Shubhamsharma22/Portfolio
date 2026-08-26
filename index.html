@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shubham Sharma — Fresher Full Stack Developer. MSc Computer Science 2025. GeeksforGeeks Certified Developer. Open to Full-Time Jobs & Internships." />
+  <meta name="keywords" content="Shubham Sharma, Full Stack Developer, React, Node.js, MongoDB, Portfolio, MSc Computer Science" />
+  <meta name="author" content="Shubham Sharma" />
+  <title>Shubham Sharma — Full Stack Developer</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <!-- Ensure animations show when JS is disabled -->
+  <noscript>
+    <style>
+      .fade-up, .reveal, .reveal-stagger {
+        opacity: 1 !important;
+        transform: none !important;
+        animation: none !important;
+      }
+    </style>
+  </noscript>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header" role="banner">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="nav__logo" aria-label="Shubham Sharma — Home">
+        <span class="logo-text">Shubham Sharma</span>
+        <span class="logo-dot"></span>
+      </a>
+
+      <ul class="nav__menu" id="nav-menu" role="list">
+        <li><a href="#home"     class="nav__link" data-section="home">Home</a></li>
+        <li><a href="#about"    class="nav__link" data-section="about">About</a></li>
+        <li><a href="#skills"   class="nav__link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="nav__link" data-section="projects">Projects</a></li>
+        <li><a href="#contact"  class="nav__link" data-section="contact">Contact</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light/dark theme" title="Toggle theme">
+          <span class="theme-toggle__icon theme-toggle__sun" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+              <line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+            </svg>
+          </span>
+          <span class="theme-toggle__icon theme-toggle__moon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+          </span>
+        </button>
+
+        <button class="hamburger" id="hamburger" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="nav-menu">
+          <span class="hamburger__bar"></span>
+          <span class="hamburger__bar"></span>
+          <span class="hamburger__bar"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home" aria-label="Hero section">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__gradient"></div>
+        <div class="hero__grid"></div>
+        <div class="hero__orb hero__orb--1"></div>
+        <div class="hero__orb hero__orb--2"></div>
+        <div class="hero__orb hero__orb--3"></div>
+        <div class="hero__particles" id="particles" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero__content container">
+        <div class="hero__text">
+          <div class="hero__greeting fade-up" style="--delay: 0.1s">
+            <span class="greeting-line"></span>
+            <span>Hi, I'm</span>
+          </div>
+          <h1 class="hero__name fade-up" style="--delay: 0.2s">Shubham Sharma</h1>
+          <h2 class="hero__role fade-up" style="--delay: 0.3s">
+            <span class="role-prefix">&lt;</span>
+            <span class="typed-text" id="typed-text"></span>
+            <span class="cursor-blink" aria-hidden="true">|</span>
+            <span class="role-suffix">/&gt;</span>
+          </h2>
+          <p class="hero__tagline fade-up" style="--delay: 0.4s">
+            Building interfaces. Developing applications. Solving problems.
+          </p>
+          <p class="hero__description fade-up" style="--delay: 0.5s">
+            MSc Computer Science graduate passionate about building responsive and practical web applications using modern frontend and backend technologies.
+          </p>
+
+          <div class="hero__badges fade-up" style="--delay: 0.6s">
+            <span class="badge badge--outline">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              MSc CS 2025
+            </span>
+            <span class="badge badge--outline">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+              GeeksforGeeks Certified
+            </span>
+          </div>
+
+          <div class="hero__status fade-up" style="--delay: 0.7s">
+            <span class="status-badge">
+              <span class="status-dot" aria-hidden="true"></span>
+              Open to Full-Time Jobs &amp; Internships
+            </span>
+          </div>
+
+          <div class="hero__cta fade-up" style="--delay: 0.8s">
+            <a href="#projects" class="btn btn--primary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              View Projects
+            </a>
+            <a href="#contact" class="btn btn--secondary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              Let's Connect
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__visual fade-up" style="--delay: 0.4s" aria-hidden="true">
+          <div class="hero__code-card">
+            <div class="code-card__header">
+              <span class="dot dot--red"></span>
+              <span class="dot dot--yellow"></span>
+              <span class="dot dot--green"></span>
+              <span class="code-card__filename">developer.js</span>
+            </div>
+            <pre class="code-card__body"><code><span class="code-keyword">const</span> <span class="code-var">shubham</span> <span class="code-op">=</span> {
+  <span class="code-key">name</span><span class="code-op">:</span> <span class="code-str">"Shubham Sharma"</span>,
+  <span class="code-key">role</span><span class="code-op">:</span> <span class="code-str">"Full Stack Developer"</span>,
+  <span class="code-key">degree</span><span class="code-op">:</span> <span class="code-str">"MSc CS 2025"</span>,
+  <span class="code-key">cert</span><span class="code-op">:</span> <span class="code-str">"GeeksforGeeks Dev"</span>,
+  <span class="code-key">stack</span><span class="code-op">:</span> [
+    <span class="code-str">"React"</span>, <span class="code-str">"Node.js"</span>,
+    <span class="code-str">"Express"</span>, <span class="code-str">"MongoDB"</span>
+  ],
+  <span class="code-key">status</span><span class="code-op">:</span> <span class="code-str">"open_to_work"</span> <span class="code-comment">✓</span>
+};</code></pre>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__scroll-hint" aria-label="Scroll down">
+        <span>Scroll</span>
+        <div class="scroll-arrow" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about section" id="about" aria-label="About section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Who I Am</span>
+          <h2 class="section-title">About Me</h2>
+        </div>
+
+        <div class="about__grid">
+          <div class="about__image-col reveal">
+            <div class="about__portrait-wrapper">
+              <div class="about__portrait" role="img" aria-label="Shubham Sharma portrait placeholder">
+                <div class="portrait-placeholder">
+                  <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <circle cx="60" cy="45" r="22" fill="currentColor" opacity="0.4"/>
+                    <ellipse cx="60" cy="100" rx="35" ry="25" fill="currentColor" opacity="0.3"/>
+                    <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-size="10" fill="currentColor" opacity="0.6" font-family="Inter, sans-serif">SS</text>
+                  </svg>
+                </div>
+              </div>
+              <div class="portrait-glow" aria-hidden="true"></div>
+              <div class="portrait-ring portrait-ring--1" aria-hidden="true"></div>
+              <div class="portrait-ring portrait-ring--2" aria-hidden="true"></div>
+            </div>
+          </div>
+
+          <div class="about__content-col reveal" style="--delay: 0.2s">
+            <p class="about__bio">
+              I am a passionate Full Stack Developer who blends creativity with technology to build intuitive, responsive, and visually engaging web applications. I enjoy turning ideas into practical digital experiences using modern frontend and backend technologies. I am eager to contribute to a development team, learn from real-world challenges, and grow as a professional developer.
+            </p>
+
+            <div class="about__cards">
+              <div class="about-card reveal-stagger" style="--i: 0">
+                <div class="about-card__icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                </div>
+                <div class="about-card__body">
+                  <h3 class="about-card__title">Education</h3>
+                  <p class="about-card__text">MSc Computer Science — 2025</p>
+                </div>
+              </div>
+
+              <div class="about-card reveal-stagger" style="--i: 1">
+                <div class="about-card__icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+                </div>
+                <div class="about-card__body">
+                  <h3 class="about-card__title">Certification</h3>
+                  <p class="about-card__text">GeeksforGeeks Certified Developer</p>
+                </div>
+              </div>
+
+              <div class="about-card reveal-stagger" style="--i: 2">
+                <div class="about-card__icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+                </div>
+                <div class="about-card__body">
+                  <h3 class="about-card__title">Career Goal</h3>
+                  <p class="about-card__text">Seeking Full-Time Jobs &amp; Internships</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="skills section" id="skills" aria-label="Skills section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">What I Know</span>
+          <h2 class="section-title">Skills &amp; Technologies</h2>
+        </div>
+
+        <div class="skills__grid">
+
+          <div class="skill-category reveal-stagger" style="--i: 0">
+            <div class="skill-category__header">
+              <span class="skill-category__icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </span>
+              <h3>Frontend</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">HTML</span>
+              <span class="skill-tag">CSS</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">React</span>
+              <span class="skill-tag">Tailwind CSS</span>
+            </div>
+          </div>
+
+          <div class="skill-category reveal-stagger" style="--i: 1">
+            <div class="skill-category__header">
+              <span class="skill-category__icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              </span>
+              <h3>Backend</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Node.js</span>
+              <span class="skill-tag">Express.js</span>
+              <span class="skill-tag">REST APIs</span>
+            </div>
+          </div>
+
+          <div class="skill-category reveal-stagger" style="--i: 2">
+            <div class="skill-category__header">
+              <span class="skill-category__icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+              </span>
+              <h3>Database</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">MongoDB</span>
+              <span class="skill-tag">Mongoose</span>
+            </div>
+          </div>
+
+          <div class="skill-category reveal-stagger" style="--i: 3">
+            <div class="skill-category__header">
+              <span class="skill-category__icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+              </span>
+              <h3>State Management</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Redux</span>
+              <span class="skill-tag">React State</span>
+            </div>
+          </div>
+
+          <div class="skill-category reveal-stagger" style="--i: 4">
+            <div class="skill-category__header">
+              <span class="skill-category__icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+              </span>
+              <h3>Tools</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Git</span>
+              <span class="skill-tag">GitHub</span>
+              <span class="skill-tag">VS Code</span>
+              <span class="skill-tag">Postman</span>
+            </div>
+          </div>
+
+          <div class="skill-category reveal-stagger" style="--i: 5">
+            <div class="skill-category__header">
+              <span class="skill-category__icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+              </span>
+              <h3>UI/UX</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Figma</span>
+              <span class="skill-tag">Responsive Design</span>
+              <span class="skill-tag">Wireframing</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="projects section" id="projects" aria-label="Projects section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">What I've Built</span>
+          <h2 class="section-title">Projects</h2>
+          <p class="section-intro">
+            Every project I build is an opportunity to turn ideas into practical digital experiences, combining frontend development, backend APIs, databases, state management, and responsive UI.
+          </p>
+        </div>
+
+        <!-- Project 1 — screenshot left, content right -->
+        <article class="project-item project-item--normal reveal" aria-label="Appointment Management Dashboard project">
+          <div class="project-item__visual">
+            <div class="project-screenshot project-screenshot--1" role="img" aria-label="Appointment Management Dashboard screenshot placeholder">
+              <div class="screenshot-content">
+                <div class="screenshot-topbar">
+                  <div class="topbar-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                  <div class="topbar-url">https://appointment-dashboard-front-end.onrender.com/</div>
+                </div>
+                <div class="screenshot-body">
+                  <div class="mock-sidebar">
+                    <div class="mock-logo-block"></div>
+                    <div class="mock-nav-item mock-nav-item--active"></div>
+                    <div class="mock-nav-item"></div>
+                    <div class="mock-nav-item"></div>
+                    <div class="mock-nav-item"></div>
+                  </div>
+                  <div class="mock-main">
+                    <div class="mock-header-row">
+                      <div class="mock-title-block"></div>
+                      <div class="mock-btn-block"></div>
+                    </div>
+                    <div class="mock-stat-row">
+                      <div class="mock-stat"></div>
+                      <div class="mock-stat"></div>
+                      <div class="mock-stat"></div>
+                    </div>
+                    <div class="mock-table">
+                      <div class="mock-row mock-row--head"></div>
+                      <div class="mock-row"></div>
+                      <div class="mock-row"></div>
+                      <div class="mock-row"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="screenshot-label">Appointment Management Dashboard</div>
+              </div>
+            </div>
+          </div>
+          <div class="project-item__content">
+            <div class="project-number" aria-hidden="true">01</div>
+            <h3 class="project-title">Appointment Management Dashboard</h3>
+            <div class="project-tech-list" aria-label="Technologies used">
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">Express.js</span>
+              <span class="tech-tag">MongoDB</span>
+              <span class="tech-tag">Mongoose</span>
+            </div>
+            <p class="project-desc">
+              A full-stack appointment management application featuring patient information, doctor selection, scheduling, appointment booking, REST APIs, and MongoDB integration.
+            </p>
+            <ul class="project-features" aria-label="Project features">
+              <li>Patient info &amp; doctor selection</li>
+              <li>Appointment scheduling &amp; booking</li>
+              <li>REST API backend with Express.js</li>
+              <li>MongoDB &amp; Mongoose data layer</li>
+            </ul>
+            <div class="project-cta">
+              <a href="https://appointment-dashboard-front-end.onrender.com/" class="btn btn--primary btn--sm" aria-label="View Appointment Management Dashboard project">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                View Project
+              </a>
+              <a href="https://github.com/Shubhamsharma22/Appointment-Dashboard" class="btn btn--ghost btn--sm" aria-label="View Appointment Management Dashboard on GitHub">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 — content left, screenshot right -->
+        <article class="project-item project-item--reverse reveal" style="--delay: 0.1s" aria-label="Blog App project">
+          <div class="project-item__content">
+            <div class="project-number" aria-hidden="true">02</div>
+            <h3 class="project-title">Books Management System</h3>
+            <div class="project-tech-list" aria-label="Technologies used">
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">REST API</span>
+              <span class="tech-tag">Express.js</span>
+              <span class="tech-tag">MongoDB</span>
+            </div>
+            <p class="project-desc">
+              A responsive Books Management application demonstrating React components, Routing via React, API integration, dynamic Books, Editin, and responsive UI.
+            </p>
+            <ul class="project-features" aria-label="Project features">
+              <li>React component architecture</li>
+              <li>Routing Via React</li>
+              <li>REST API integration</li>
+              <li>CRUD Operations</li>
+            </ul>
+            <div class="project-cta">
+              <a href="https://library-management-system-1-1nft.onrender.com/" class="btn btn--primary btn--sm" aria-label="View Blog App project">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                View Project
+              </a>
+              <a href="https://github.com/Shubhamsharma22/Library-Management-system" class="btn btn--ghost btn--sm" aria-label="View Blog App on GitHub">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+          <div class="project-item__visual">
+            <div class="project-screenshot project-screenshot--2" role="img" aria-label="Blog App screenshot placeholder">
+              <div class="screenshot-content">
+                <div class="screenshot-topbar">
+                  <div class="topbar-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                  <div class="topbar-url">localhost:3000/blog</div>
+                </div>
+                <div class="screenshot-body screenshot-body--blog">
+                  <div class="mock-blog-header">
+                    <div class="mock-blog-nav"></div>
+                    <div class="mock-blog-search"></div>
+                  </div>
+                  <div class="mock-blog-hero"></div>
+                  <div class="mock-blog-grid">
+                    <div class="mock-blog-card"></div>
+                    <div class="mock-blog-card"></div>
+                    <div class="mock-blog-card"></div>
+                  </div>
+                </div>
+                <div class="screenshot-label">Blog App</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 — screenshot left, content right -->
+        <article class="project-item project-item--normal reveal" style="--delay: 0.2s" aria-label="Expense Tracker project">
+          <div class="project-item__visual">
+            <div class="project-screenshot project-screenshot--3" role="img" aria-label="Expense Tracker screenshot placeholder">
+              <div class="screenshot-content">
+                <div class="screenshot-topbar">
+                  <div class="topbar-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                  <div class="topbar-url">localhost:3000/tracker</div>
+                </div>
+                <div class="screenshot-body screenshot-body--tracker">
+                  <div class="mock-tracker-header">
+                    <div class="mock-balance-card"></div>
+                    <div class="mock-tracker-actions"></div>
+                  </div>
+                  <div class="mock-expense-list">
+                    <div class="mock-expense-row mock-expense-row--income"></div>
+                    <div class="mock-expense-row mock-expense-row--expense"></div>
+                    <div class="mock-expense-row mock-expense-row--income"></div>
+                    <div class="mock-expense-row mock-expense-row--expense"></div>
+                  </div>
+                  <div class="mock-chart-area">
+                    <div class="mock-bar" style="height: 60%"></div>
+                    <div class="mock-bar" style="height: 80%"></div>
+                    <div class="mock-bar" style="height: 45%"></div>
+                    <div class="mock-bar" style="height: 90%"></div>
+                    <div class="mock-bar" style="height: 65%"></div>
+                  </div>
+                </div>
+                <div class="screenshot-label">Expense Tracker</div>
+              </div>
+            </div>
+          </div>
+          <div class="project-item__content">
+            <div class="project-number" aria-hidden="true">03</div>
+            <h3 class="project-title">Expense Tracker</h3>
+            <div class="project-tech-list" aria-label="Technologies used">
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">CSS</span>
+            </div>
+            <p class="project-desc">
+              An interactive expense tracking application demonstrating React state management, expense categorization, filtering, dynamic rendering, and responsive UI.
+            </p>
+            <ul class="project-features" aria-label="Project features">
+              <li>React state management</li>
+              <li>Expense categorization</li>
+              <li>Dynamic filtering &amp; rendering</li>
+              <li>Fully responsive UI</li>
+            </ul>
+            <div class="project-cta">
+              <a href="#" class="btn btn--primary btn--sm" aria-label="View Expense Tracker project">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                View Project
+              </a>
+              <a href="#" class="btn btn--ghost btn--sm" aria-label="View Expense Tracker on GitHub">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== JOURNEY / CAREER ===== -->
+    <section class="journey section" id="journey" aria-label="Career journey section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">My Path</span>
+          <h2 class="section-title">My Journey</h2>
+        </div>
+
+        <div class="journey__cards">
+          <div class="journey-card reveal-stagger" style="--i: 0">
+            <div class="journey-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </div>
+            <div class="journey-card__year">2025</div>
+            <h3 class="journey-card__title">MSc Computer Science</h3>
+            <p class="journey-card__text">Completed 2025</p>
+          </div>
+
+          <div class="journey-card reveal-stagger" style="--i: 1">
+            <div class="journey-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+            </div>
+            <div class="journey-card__year">Certified</div>
+            <h3 class="journey-card__title">GeeksforGeeks Certified Developer</h3>
+            <p class="journey-card__text">Full Stack Development Certification</p>
+          </div>
+
+          <div class="journey-card reveal-stagger" style="--i: 2">
+            <div class="journey-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div class="journey-card__year">Now</div>
+            <h3 class="journey-card__title">Open to Opportunities</h3>
+            <p class="journey-card__text">Full-Time Jobs &amp; Internships</p>
+          </div>
+        </div>
+
+        <blockquote class="journey__quote reveal" style="--delay: 0.4s">
+          <p>I am looking for opportunities where I can apply my development skills, work on real-world applications, collaborate with experienced developers, and continue learning.</p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS =====
+    <section class="testimonials section" id="testimonials" aria-label="Testimonials section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Kind Words</span>
+          <h2 class="section-title">Testimonials</h2>
+          <p class="section-note testimonials__placeholder-note">
+            <em>These are placeholder testimonials — replace them with real ones when available.</em>
+          </p>
+        </div>
+
+        <div class="testimonials__wrapper reveal">
+          <div class="testimonials__slider" id="testimonials-slider" aria-live="polite">
+
+            <div class="testimonial-card" role="article" aria-label="Testimonial 1">
+              <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+                <span aria-hidden="true">★★★★★</span>
+              </div>
+              <blockquote class="testimonial-card__quote">
+                "Shubham demonstrated a strong understanding of full-stack concepts during our sessions. His ability to grasp React and Node.js quickly shows great potential for a fresher developer."
+              </blockquote>
+              <div class="testimonial-card__author">
+                <div class="author-avatar" aria-hidden="true">MR</div>
+                <div class="author-info">
+                  <span class="author-name">Mentor / Reviewer</span>
+                  <span class="author-role">Placeholder — Replace with real testimonial</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card" role="article" aria-label="Testimonial 2">
+              <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+                <span aria-hidden="true">★★★★★</span>
+              </div>
+              <blockquote class="testimonial-card__quote">
+                "A passionate developer who approaches problems with curiosity and persistence. The projects showcase solid understanding of MERN stack fundamentals and responsive design principles."
+              </blockquote>
+              <div class="testimonial-card__author">
+                <div class="author-avatar" aria-hidden="true">PR</div>
+                <div class="author-info">
+                  <span class="author-name">Peer / Reviewer</span>
+                  <span class="author-role">Placeholder — Replace with real testimonial</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card" role="article" aria-label="Testimonial 3">
+              <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+                <span aria-hidden="true">★★★★★</span>
+              </div>
+              <blockquote class="testimonial-card__quote">
+                "Shubham's portfolio reflects a genuine passion for web development. His work on the Appointment Dashboard shows he can handle both frontend UI and backend API design effectively."
+              </blockquote>
+              <div class="testimonial-card__author">
+                <div class="author-avatar" aria-hidden="true">CR</div>
+                <div class="author-info">
+                  <span class="author-name">Code Reviewer</span>
+                  <span class="author-role">Placeholder — Replace with real testimonial</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="testimonials__controls" aria-label="Testimonial navigation">
+            <button class="testimonial-btn testimonial-btn--prev" id="prev-btn" aria-label="Previous testimonial">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <div class="testimonials__dots" id="testimonials-dots" role="tablist" aria-label="Testimonial indicators"></div>
+            <button class="testimonial-btn testimonial-btn--next" id="next-btn" aria-label="Next testimonial">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section> -->
+
+    <!-- ===== MINI GALLERY ===== -->
+    <section class="gallery section" id="gallery" aria-label="Project gallery section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Visual Showcase</span>
+          <h2 class="section-title">Project Gallery</h2>
+        </div>
+
+        <div class="gallery__grid">
+
+          <div class="gallery-item reveal-stagger" style="--i: 0" aria-label="Appointment Management Dashboard gallery item">
+            <div class="gallery-item__visual gallery-visual--1">
+              <div class="gallery-screenshot">
+                <div class="gs-topbar" aria-hidden="true"><span></span><span></span><span></span></div>
+                <div class="gs-sidebar" aria-hidden="true">
+                  <div class="gs-s-item gs-s-item--active"></div>
+                  <div class="gs-s-item"></div>
+                  <div class="gs-s-item"></div>
+                </div>
+                <div class="gs-body" aria-hidden="true">
+                  <div class="gs-stat-row">
+                    <div class="gs-stat"></div>
+                    <div class="gs-stat"></div>
+                    <div class="gs-stat"></div>
+                  </div>
+                  <div class="gs-table">
+                    <div class="gs-row"></div>
+                    <div class="gs-row"></div>
+                    <div class="gs-row"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="gallery-item__overlay">
+              <span class="gallery-item__name">Appointment Dashboard</span>
+              <span class="gallery-item__tech">React · Node.js · MongoDB</span>
+            </div>
+          </div>
+
+          <div class="gallery-item reveal-stagger" style="--i: 1" aria-label="Blog App gallery item">
+            <div class="gallery-item__visual gallery-visual--2">
+              <div class="gallery-screenshot">
+                <div class="gs-topbar" aria-hidden="true"><span></span><span></span><span></span></div>
+                <div class="gs-blog-header" aria-hidden="true">
+                  <div class="gs-blog-title"></div>
+                  <div class="gs-blog-search"></div>
+                </div>
+                <div class="gs-blog-grid" aria-hidden="true">
+                  <div class="gs-blog-card"></div>
+                  <div class="gs-blog-card"></div>
+                  <div class="gs-blog-card"></div>
+                  <div class="gs-blog-card gs-blog-card--wide"></div>
+                </div>
+              </div>
+            </div>
+            <div class="gallery-item__overlay">
+              <span class="gallery-item__name">Books Management App</span>
+              <span class="gallery-item__tech">React · Express · REST API</span>
+            </div>
+          </div>
+
+          <div class="gallery-item reveal-stagger" style="--i: 2" aria-label="Expense Tracker gallery item">
+            <div class="gallery-item__visual gallery-visual--3">
+              <div class="gallery-screenshot">
+                <div class="gs-topbar" aria-hidden="true"><span></span><span></span><span></span></div>
+                <div class="gs-tracker" aria-hidden="true">
+                  <div class="gs-balance"></div>
+                  <div class="gs-tracker-list">
+                    <div class="gs-tracker-item gs-tracker-item--green"></div>
+                    <div class="gs-tracker-item gs-tracker-item--red"></div>
+                    <div class="gs-tracker-item gs-tracker-item--green"></div>
+                  </div>
+                  <div class="gs-bars">
+                    <div class="gs-bar" style="height:55%"></div>
+                    <div class="gs-bar" style="height:75%"></div>
+                    <div class="gs-bar" style="height:40%"></div>
+                    <div class="gs-bar" style="height:85%"></div>
+                    <div class="gs-bar" style="height:60%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="gallery-item__overlay">
+              <span class="gallery-item__name">Expense Tracker</span>
+              <span class="gallery-item__tech">React · JavaScript · CSS</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact section" id="contact" aria-label="Contact section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Let's Connect</h2>
+          <p class="contact__desc">
+            I'm currently looking for full-time opportunities and internships where I can contribute, learn, and grow as a Full Stack Developer.
+          </p>
+        </div>
+
+        <div class="contact__cards">
+
+          <a href="https://www.linkedin.com/in/shubham-sharma-682249148" target="_blank" rel="noopener noreferrer" class="contact-card reveal-stagger" style="--i: 0" aria-label="Connect with Shubham Sharma on LinkedIn">
+            <div class="contact-card__icon contact-card__icon--linkedin">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </div>
+            <h3 class="contact-card__title">LinkedIn</h3>
+            <p class="contact-card__text">Connect professionally</p>
+            <span class="contact-card__arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="https://github.com/Shubhamsharma22" target="_blank" rel="noopener noreferrer" class="contact-card reveal-stagger" style="--i: 1" aria-label="Explore Shubham Sharma's code on GitHub">
+            <div class="contact-card__icon contact-card__icon--github">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+            </div>
+            <h3 class="contact-card__title">GitHub</h3>
+            <p class="contact-card__text">Explore my code and projects</p>
+            <span class="contact-card__arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="mailto:ssfbd100@gmail.com" class="contact-card reveal-stagger" style="--i: 2" aria-label="Send Shubham Sharma an email">
+            <div class="contact-card__icon contact-card__icon--email">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <h3 class="contact-card__title">Email</h3>
+            <p class="contact-card__text">Get in touch</p>
+            <span class="contact-card__arrow" aria-hidden="true">→</span>
+          </a>
+
+        </div>
+
+        <div class="contact__footer reveal" style="--delay: 0.5s">
+          <div class="status-badge status-badge--large">
+            <span class="status-dot" aria-hidden="true"></span>
+            Open to Full-Time Jobs &amp; Internships
+          </div>
+          <a href="mailto:shubham@example.com" class="btn btn--primary btn--lg">
+            Let's Connect
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="#home" class="footer__logo" aria-label="Shubham Sharma — Back to top">Shubham Sharma</a>
+          <p class="footer__tagline">Fresher Full Stack Developer</p>
+        </div>
+
+        <nav class="footer__nav" aria-label="Footer navigation">
+          <a href="#home"     class="footer__link">Home</a>
+          <a href="#about"    class="footer__link">About</a>
+          <a href="#skills"   class="footer__link">Skills</a>
+          <a href="#projects" class="footer__link">Projects</a>
+          <a href="#contact"  class="footer__link">Contact</a>
+        </nav>
+
+        <div class="footer__social" aria-label="Social links">
+          <a href="https://www.linkedin.com/in/shubham-sharma" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="https://github.com/shubhamsharma" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="GitHub">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+          </a>
+          <a href="mailto:shubham@example.com" class="footer__social-link" aria-label="Email">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; 2026 Shubham Sharma. All rights reserved.</p>
+        <p class="footer__built">Built with passion &amp; modern web technologies</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile menu overlay -->
+  <div class="nav-overlay" id="nav-overlay" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
